@@ -1,0 +1,22 @@
+body {
+  background-color: #302f2f; /* Netflix black */
+
+}
+
+.navbar {
+  background-color: #141414 !important;
+  transition: background-color 0.3s ease;
+}
+
+.navbar-brand {
+  letter-spacing: 1px;
+}
+
+.nav-link:hover {
+  color: #e50914 !important; /* Netflix red */
+  transition: color 0.2s ease;
+}
+
+.navbar.scrolled {
+  background-color: rgba(20, 20, 20, 0.95) !important;
+}
